@@ -799,7 +799,7 @@
 	      </div>
 	    </div>
 	    <div id="versionInfo" class="version-popover">
-	      <span class="tag neutral">版本 2026-08-09-data220</span>
+	      <span class="tag neutral">版本 2026-11-27-data331</span>
 	      <span class="tag" id="dataStatus">本地数据</span>
 	    </div>
 	  </header>
@@ -811,7 +811,6 @@
 	        <div class="card">
 	          <div class="tabs">
 	            <button class="tab active" data-tab="simulate">投注分析</button>
-	            <button class="tab" data-tab="combinations">组合聚合</button>
 	            <button class="tab" data-tab="basic">基础信息</button>
 	            <button class="tab" data-tab="dashboard">趋势看板</button>
             <button class="tab" data-tab="records">开奖记录</button>
@@ -953,20 +952,6 @@
               </table>
             </div>
           </div>
-
-          <div id="combinationsPanel" class="hidden">
-            <h2>组合聚合</h2>
-            <div class="notice" id="combinationNotice">加载中</div>
-            <div class="record-actions"><button id="manualCombinationCrawl" class="primary" type="button">手动采集最新组合</button></div>
-            <div class="form-row">
-              <div><label for="combinationDate">采集日期</label><input id="combinationDate" type="date"></div>
-              <div><label for="combinationRange">统计周期</label><select id="combinationRange"><option value="7">近 7 天</option><option value="30">近 30 天</option></select></div>
-            </div>
-            <div class="analysis-grid" id="combinationMetrics"></div>
-            <h3 style="margin-top:18px;">当日组合</h3>
-            <div class="table-wrap"><table><thead><tr><th>来源</th><th>覆盖期号</th><th>组合</th><th>方式</th><th>状态</th><th>证据</th></tr></thead><tbody id="combinationRows"></tbody></table></div>
-            <div class="grid two" style="margin-top:18px;"><div><h3>生肖重合</h3><div id="combinationZodiacOverlap"></div></div><div><h3>号码重合</h3><div id="combinationNumberOverlap"></div></div></div>
-          </div>
         </div>
       </div>
 
@@ -1023,20 +1008,6 @@
             </div>
             <div id="formMsg" class="muted"></div>
           </form>
-      </div>
-    </div>
-  </div>
-
-  <div class="modal-backdrop" id="combinationPasswordModal" aria-hidden="true">
-    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="combinationPasswordTitle">
-      <div class="modal-header"><h2 id="combinationPasswordTitle">进入组合聚合</h2></div>
-      <div class="modal-body">
-        <form id="combinationPasswordForm">
-          <label for="combinationPasswordInput">访问密码</label>
-          <input id="combinationPasswordInput" type="password" inputmode="numeric" autocomplete="current-password" required>
-          <div id="combinationPasswordMessage" class="muted" style="margin-top:8px;"></div>
-          <div class="record-actions"><button type="button" id="cancelCombinationPassword">取消</button><button class="primary" type="submit">进入</button></div>
-        </form>
       </div>
     </div>
   </div>
@@ -1262,9 +1233,121 @@
 217期,2026-08-05,34雞(红),12羊(红),11猴(绿),30牛(红),42牛(蓝),07鼠(红),26蛇(蓝)
 218期,2026-08-06,02蛇(红),13馬(红),47猴(蓝),38蛇(绿),46雞(红),23猴(红),17虎(绿)
 219期,2026-08-07,31鼠(蓝),41虎(蓝),07鼠(红),08豬(红),29虎(红),22雞(绿),43鼠(绿)
-220期,2026-08-08,27龍(绿),39龍(绿),04兔(蓝),12羊(红),38蛇(绿),25馬(蓝),48羊(蓝)`;
+220期,2026-08-08,27龍(绿),39龍(绿),04兔(蓝),12羊(红),38蛇(绿),25馬(蓝),48羊(蓝)
+221期,2026-08-09,24羊(红),14蛇(蓝),18牛(红),48羊(蓝),46雞(红),28兔(绿),01馬(红)
+222期,2026-08-10,49馬(绿),14蛇(蓝),47猴(蓝),27龍(绿),18牛(红),38蛇(绿),26蛇(蓝)
+223期,2026-08-11,21狗(绿),43鼠(绿),01馬(红),38蛇(绿),29虎(红),44豬(绿),23猴(红)
+224期,2026-08-12,25馬(蓝),19鼠(红),08豬(红),49馬(绿),18牛(红),36羊(蓝),09狗(蓝)
+225期,2026-08-13,07鼠(红),34雞(红),27龍(绿),10雞(蓝),19鼠(红),38蛇(绿),01馬(红)
+226期,2026-08-14,01馬(红),11猴(绿),29虎(红),38蛇(绿),04兔(蓝),33狗(绿),17虎(绿)
+227期,2026-08-15,23猴(红),24羊(红),29虎(红),07鼠(红),13馬(红),31鼠(蓝),16兔(绿)
+228期,2026-08-16,38蛇(绿),26蛇(蓝),08豬(红),06牛(绿),29虎(红),18牛(红),23猴(红)
+229期,2026-08-17,11猴(绿),07鼠(红),15龍(蓝),13馬(红),33狗(绿),16兔(绿),38蛇(绿)
+230期,2026-08-18,28兔(绿),26蛇(蓝),47猴(蓝),14蛇(蓝),49馬(绿),10雞(蓝),16兔(绿)
+231期,2026-08-19,39龍(绿),46雞(红),23猴(红),11猴(绿),08豬(红),13馬(红),20豬(蓝)
+232期,2026-08-20,29虎(红),10雞(蓝),17虎(绿),04兔(蓝),46雞(红),20豬(蓝),42牛(蓝)
+233期,2026-08-21,18牛(红),41虎(蓝),05虎(绿),49馬(绿),04兔(蓝),34雞(红),07鼠(红)
+234期,2026-08-22,25馬(蓝),30牛(红),37馬(蓝),19鼠(红),07鼠(红),17虎(绿),39龍(绿)
+235期,2026-08-23,27龍(绿),26蛇(蓝),35猴(红),17虎(绿),44豬(绿),21狗(绿),32豬(绿)
+236期,2026-08-24,26蛇(蓝),35猴(红),42牛(蓝),09狗(蓝),14蛇(蓝),17虎(绿),11猴(绿)
+237期,2026-08-25,47猴(蓝),36羊(蓝),14蛇(蓝),06牛(绿),41虎(蓝),25馬(蓝),12羊(红)
+238期,2026-08-26,35猴(红),44豬(绿),23猴(红),04兔(蓝),07鼠(红),21狗(绿),17虎(绿)
+239期,2026-08-27,47猴(蓝),43鼠(绿),34雞(红),17虎(绿),22雞(绿),07鼠(红),05虎(绿)
+240期,2026-08-28,02蛇(红),34雞(红),22雞(绿),26蛇(蓝),28兔(绿),37馬(蓝),27龍(绿)
+241期,2026-08-29,29虎(红),45狗(红),27龍(绿),21狗(绿),42牛(蓝),41虎(蓝),49馬(绿)
+242期,2026-08-30,29虎(红),35猴(红),46雞(红),32豬(绿),13馬(红),31鼠(蓝),09狗(蓝)
+243期,2026-08-31,42牛(蓝),17虎(绿),12羊(红),46雞(红),09狗(蓝),24羊(红),21狗(绿)
+244期,2026-09-01,09狗(蓝),14蛇(蓝),03龍(蓝),17虎(绿),33狗(绿),40兔(红),46雞(红)
+245期,2026-09-02,22雞(绿),23猴(红),14蛇(蓝),02蛇(红),13馬(红),38蛇(绿),18牛(红)
+246期,2026-09-03,22雞(绿),24羊(红),19鼠(红),10雞(蓝),20豬(蓝),01馬(红),30牛(红)
+247期,2026-09-04,03龍(蓝),09狗(蓝),43鼠(绿),29虎(红),46雞(红),04兔(蓝),40兔(红)
+248期,2026-09-05,43鼠(绿),26蛇(蓝),49馬(绿),39龍(绿),14蛇(蓝),27龍(绿),20豬(蓝)
+249期,2026-09-06,41虎(蓝),22雞(绿),13馬(红),36羊(蓝),26蛇(蓝),29虎(红),23猴(红)
+250期,2026-09-07,10雞(蓝),06牛(绿),39龍(绿),47猴(蓝),37馬(蓝),17虎(绿),14蛇(蓝)
+251期,2026-09-08,09狗(蓝),06牛(绿),11猴(绿),25馬(蓝),08豬(红),45狗(红),30牛(红)
+252期,2026-09-09,33狗(绿),41虎(蓝),43鼠(绿),13馬(红),06牛(绿),48羊(蓝),22雞(绿)
+253期,2026-09-10,05虎(绿),35猴(红),15龍(蓝),28兔(绿),13馬(红),49馬(绿),16兔(绿)
+254期,2026-09-11,26蛇(蓝),44豬(绿),35猴(红),06牛(绿),16兔(绿),10雞(蓝),02蛇(红)
+255期,2026-09-12,36羊(蓝),22雞(绿),06牛(绿),47猴(蓝),39龍(绿),11猴(绿),44豬(绿)
+256期,2026-09-13,40兔(红),15龍(蓝),09狗(蓝),37馬(蓝),07鼠(红),03龍(蓝),01馬(红)
+257期,2026-09-14,08豬(红),46雞(红),47猴(蓝),39龍(绿),27龍(绿),45狗(红),07鼠(红)
+258期,2026-09-15,03龍(蓝),23猴(红),21狗(绿),35猴(红),05虎(绿),19鼠(红),46雞(红)
+259期,2026-09-16,43鼠(绿),33狗(绿),49馬(绿),36羊(蓝),19鼠(红),30牛(红),22雞(绿)
+260期,2026-09-17,25馬(蓝),26蛇(蓝),44豬(绿),32豬(绿),06牛(绿),48羊(蓝),20豬(蓝)
+261期,2026-09-18,06牛(绿),25馬(蓝),43鼠(绿),46雞(红),29虎(红),47猴(蓝),24羊(红)
+262期,2026-09-19,38蛇(绿),22雞(绿),33狗(绿),47猴(蓝),36羊(蓝),07鼠(红),30牛(红)
+263期,2026-09-20,44豬(绿),28兔(绿),03龍(蓝),02蛇(红),24羊(红),13馬(红),09狗(蓝)
+264期,2026-09-21,10雞(蓝),06牛(绿),08豬(红),31鼠(蓝),22雞(绿),24羊(红),21狗(绿)
+265期,2026-09-22,05虎(绿),46雞(红),40兔(红),23猴(红),26蛇(蓝),44豬(绿),49馬(绿)
+266期,2026-09-23,38蛇(绿),42牛(蓝),37馬(蓝),29虎(红),45狗(红),18牛(红),08豬(红)
+267期,2026-09-24,16兔(绿),20豬(蓝),25馬(蓝),22雞(绿),09狗(蓝),41虎(蓝),40兔(红)
+268期,2026-09-25,48羊(蓝),34雞(红),11猴(绿),21狗(绿),19鼠(红),36羊(蓝),40兔(红)
+269期,2026-09-26,19鼠(红),40兔(红),36羊(蓝),05虎(绿),38蛇(绿),16兔(绿),22雞(绿)
+270期,2026-09-27,39龍(绿),34雞(红),20豬(蓝),24羊(红),17虎(绿),06牛(绿),19鼠(红)
+271期,2026-09-28,25馬(蓝),02蛇(红),05虎(绿),22雞(绿),20豬(蓝),31鼠(蓝),35猴(红)
+272期,2026-09-29,43鼠(绿),15龍(蓝),04兔(蓝),06牛(绿),32豬(绿),36羊(蓝),02蛇(红)
+273期,2026-09-30,30牛(红),03龍(蓝),25馬(蓝),28兔(绿),06牛(绿),17虎(绿),05虎(绿)
+274期,2026-10-01,12羊(红),16兔(绿),32豬(绿),05虎(绿),39龍(绿),36羊(蓝),33狗(绿)
+275期,2026-10-02,42牛(蓝),49馬(绿),04兔(蓝),47猴(蓝),14蛇(蓝),43鼠(绿),17虎(绿)
+276期,2026-10-03,02蛇(红),21狗(绿),17虎(绿),40兔(红),11猴(绿),24羊(红),14蛇(蓝)
+277期,2026-10-04,41虎(蓝),23猴(红),14蛇(蓝),31鼠(蓝),13馬(红),32豬(绿),11猴(绿)
+278期,2026-10-05,06牛(绿),40兔(红),24羊(红),29虎(红),44豬(绿),01馬(红),02蛇(红)
+279期,2026-10-06,29虎(红),32豬(绿),47猴(蓝),38蛇(绿),06牛(绿),26蛇(蓝),10雞(蓝)
+280期,2026-10-07,01馬(红),26蛇(蓝),28兔(绿),29虎(红),03龍(蓝),05虎(绿),15龍(蓝)
+281期,2026-10-08,22雞(绿),19鼠(红),21狗(绿),32豬(绿),48羊(蓝),38蛇(绿),10雞(蓝)
+282期,2026-10-09,44豬(绿),03龍(蓝),37馬(蓝),46雞(红),29虎(红),20豬(蓝),23猴(红)
+283期,2026-10-10,35猴(红),08豬(红),15龍(蓝),06牛(绿),21狗(绿),01馬(红),18牛(红)
+284期,2026-10-11,04兔(蓝),35猴(红),22雞(绿),48羊(蓝),03龍(蓝),18牛(红),32豬(绿)
+285期,2026-10-12,46雞(红),45狗(红),43鼠(绿),39龍(绿),20豬(蓝),40兔(红),19鼠(红)
+286期,2026-10-13,37馬(蓝),49馬(绿),28兔(绿),08豬(红),29虎(红),01馬(红),24羊(红)
+287期,2026-10-14,19鼠(红),47猴(蓝),38蛇(绿),35猴(红),06牛(绿),17虎(绿),08豬(红)
+288期,2026-10-15,14蛇(蓝),48羊(蓝),05虎(绿),17虎(绿),46雞(红),21狗(绿),25馬(蓝)
+289期,2026-10-16,12羊(红),29虎(红),19鼠(红),28兔(绿),47猴(蓝),34雞(红),38蛇(绿)
+290期,2026-10-17,08豬(红),09狗(蓝),17虎(绿),15龍(蓝),07鼠(红),02蛇(红),40兔(红)
+291期,2026-10-18,32豬(绿),10雞(蓝),41虎(蓝),38蛇(绿),22雞(绿),02蛇(红),17虎(绿)
+292期,2026-10-19,39龍(绿),10雞(蓝),18牛(红),23猴(红),16兔(绿),04兔(蓝),36羊(蓝)
+293期,2026-10-20,38蛇(绿),10雞(蓝),48羊(蓝),49馬(绿),13馬(红),09狗(蓝),05虎(绿)
+294期,2026-10-21,29虎(红),43鼠(绿),10雞(蓝),02蛇(红),34雞(红),27龍(绿),28兔(绿)
+295期,2026-10-22,22雞(绿),28兔(绿),33狗(绿),17虎(绿),13馬(红),47猴(蓝),25馬(蓝)
+296期,2026-10-23,14蛇(蓝),43鼠(绿),26蛇(蓝),45狗(红),03龍(蓝),31鼠(蓝),23猴(红)
+297期,2026-10-24,27龍(绿),40兔(红),25馬(蓝),26蛇(蓝),33狗(绿),09狗(蓝),13馬(红)
+298期,2026-10-25,31鼠(蓝),36羊(蓝),40兔(红),34雞(红),37馬(蓝),43鼠(绿),08豬(红)
+299期,2026-10-26,12羊(红),19鼠(红),28兔(绿),32豬(绿),05虎(绿),42牛(蓝),23猴(红)
+300期,2026-10-27,01馬(红),29虎(红),23猴(红),17虎(绿),18牛(红),42牛(蓝),38蛇(绿)
+301期,2026-10-28,27龍(绿),41虎(蓝),23猴(红),11猴(绿),02蛇(红),43鼠(绿),17虎(绿)
+302期,2026-10-29,10雞(蓝),02蛇(红),14蛇(蓝),13馬(红),11猴(绿),12羊(红),45狗(红)
+303期,2026-10-30,08豬(红),28兔(绿),40兔(红),03龍(蓝),38蛇(绿),49馬(绿),17虎(绿)
+304期,2026-10-31,23猴(红),24羊(红),10雞(蓝),43鼠(绿),13馬(红),36羊(蓝),21狗(绿)
+305期,2026-11-01,31鼠(蓝),49馬(绿),29虎(红),44豬(绿),18牛(红),40兔(红),26蛇(蓝)
+306期,2026-11-02,39龍(绿),13馬(红),28兔(绿),09狗(蓝),14蛇(蓝),32豬(绿),15龍(蓝)
+307期,2026-11-03,48羊(蓝),38蛇(绿),49馬(绿),09狗(蓝),13馬(红),03龍(蓝),42牛(蓝)
+308期,2026-11-04,25馬(蓝),16兔(绿),28兔(绿),08豬(红),06牛(绿),40兔(红),46雞(红)
+309期,2026-11-05,34雞(红),39龍(绿),18牛(红),46雞(红),04兔(蓝),38蛇(绿),13馬(红)
+310期,2026-11-06,37馬(蓝),11猴(绿),34雞(红),02蛇(红),40兔(红),44豬(绿),46雞(红)
+311期,2026-11-07,32豬(绿),40兔(红),49馬(绿),14蛇(蓝),19鼠(红),16兔(绿),34雞(红)
+312期,2026-11-08,31鼠(蓝),46雞(红),04兔(蓝),43鼠(绿),32豬(绿),15龍(蓝),38蛇(绿)
+313期,2026-11-09,33狗(绿),39龍(绿),45狗(红),15龍(蓝),07鼠(红),20豬(蓝),43鼠(绿)
+314期,2026-11-10,13馬(红),26蛇(蓝),09狗(蓝),37馬(蓝),34雞(红),44豬(绿),31鼠(蓝)
+315期,2026-11-11,06牛(绿),09狗(蓝),25馬(蓝),27龍(绿),33狗(绿),22雞(绿),48羊(蓝)
+316期,2026-11-12,14蛇(蓝),04兔(蓝),10雞(蓝),46雞(红),45狗(红),49馬(绿),03龍(蓝)
+317期,2026-11-13,31鼠(蓝),49馬(绿),30牛(红),22雞(绿),43鼠(绿),24羊(红),26蛇(蓝)
+318期,2026-11-14,10雞(蓝),36羊(蓝),02蛇(红),09狗(蓝),26蛇(蓝),37馬(蓝),38蛇(绿)
+319期,2026-11-15,06牛(绿),03龍(蓝),15龍(蓝),13馬(红),25馬(蓝),45狗(红),05虎(绿)
+320期,2026-11-16,14蛇(蓝),17虎(绿),32豬(绿),34雞(红),24羊(红),46雞(红),20豬(蓝)
+321期,2026-11-17,15龍(蓝),45狗(红),23猴(红),08豬(红),47猴(蓝),49馬(绿),41虎(蓝)
+322期,2026-11-18,47猴(蓝),31鼠(蓝),43鼠(绿),17虎(绿),08豬(红),30牛(红),07鼠(红)
+323期,2026-11-19,33狗(绿),08豬(红),02蛇(红),09狗(蓝),15龍(蓝),41虎(蓝),47猴(蓝)
+324期,2026-11-20,19鼠(红),04兔(蓝),14蛇(蓝),12羊(红),21狗(绿),34雞(红),43鼠(绿)
+325期,2026-11-21,41虎(蓝),37馬(蓝),10雞(蓝),01馬(红),27龍(绿),17虎(绿),03龍(蓝)
+326期,2026-11-22,09狗(蓝),16兔(绿),22雞(绿),36羊(蓝),05虎(绿),47猴(蓝),23猴(红)
+327期,2026-11-23,21狗(绿),49馬(绿),07鼠(红),41虎(蓝),46雞(红),36羊(蓝),45狗(红)
+328期,2026-11-24,15龍(蓝),21狗(绿),31鼠(蓝),05虎(绿),12羊(红),47猴(蓝),06牛(绿)
+329期,2026-11-25,45狗(红),06牛(绿),46雞(红),33狗(绿),31鼠(蓝),40兔(红),44豬(绿)
+330期,2026-11-26,25馬(蓝),35猴(红),20豬(蓝),08豬(红),30牛(红),22雞(绿),26蛇(蓝)
+331期,2026-11-27,27龍(绿),18牛(红),03龍(蓝),47猴(蓝),16兔(绿),14蛇(蓝),13馬(红)
+`;
 
-    const storeKey = "tema-dashboard-records-2026-v19";
+    const storeKey = "tema-dashboard-records-2026-v20";
     const dataSourceUrl = "https://2025kj.zkclhb.com:2025/am.html";
     const sxOrder = ["马", "蛇", "龙", "兔", "虎", "牛", "鼠", "猪", "狗", "鸡", "猴", "羊"];
     const colorOrder = ["红", "蓝", "绿"];
@@ -1512,69 +1595,6 @@
           <span>${count}期未出</span>
         </div>
       `).join("");
-    }
-
-    let combinationData = null;
-    const combinationApiBase = 'https://tema-combination-collector.whuxwy.workers.dev';
-    function escapeHtml(value) { return String(value).replace(/[&<>'"]/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' })[char]); }
-    function countItems(records, key) {
-      const counts = new Map();
-      records.filter(r => r.status !== 'failed').forEach(record => (record[key] || []).forEach(item => counts.set(item, (counts.get(item) || 0) + 1)));
-      return [...counts].map(([item, count]) => ({ item, count })).sort((a, b) => b.count - a.count || a.item.localeCompare(b.item, 'zh-CN'));
-    }
-    function overlapItems(records, key) {
-      const sources = new Map();
-      records.filter(r => r.status !== 'failed').forEach(record => (record[key] || []).forEach(item => { if (!sources.has(item)) sources.set(item, new Set()); sources.get(item).add(record.sourceKey); }));
-      return [...sources].filter(([, set]) => set.size >= 2).map(([item, set]) => ({ item, moduleCount: set.size })).sort((a, b) => b.moduleCount - a.moduleCount || a.item.localeCompare(b.item, 'zh-CN'));
-    }
-    async function loadCombinationData() {
-      const date = document.getElementById('combinationDate').value || new Date().toISOString().slice(0, 10);
-      try {
-        const response = await fetch(combinationApiBase + '/api/combinations?date=' + encodeURIComponent(date));
-        if (!response.ok) throw new Error('实时接口不可用');
-        combinationData = await response.json();
-        combinationData.demo = false;
-      } catch (_) {
-        combinationData = await fetch('demo-combinations.json').then(response => response.json());
-      }
-      document.getElementById('combinationDate').value = combinationData.date || date;
-      renderCombinations();
-    }
-    function renderCombinations() {
-      if (!combinationData) return;
-      const records = combinationData.records || [];
-      const successful = records.filter(r => r.status !== 'failed').length;
-      document.getElementById('combinationNotice').textContent = combinationData.demo ? '本机演示数据，不是实时抓取结果。部署 Cloudflare Worker 后会自动读取当天采集数据。' : '实时采集数据：仅展示已通过字段校验的组合；失败记录不会用旧数据替代。';
-      document.getElementById('combinationMetrics').innerHTML = [metric('采集模块', successful + ' / ' + records.length, '成功 / 总数'), metric('失败模块', records.length - successful, '可在明细中查看原因'), metric('生肖项', countItems(records, 'zodiacs').length, '当日不同生肖'), metric('号码项', countItems(records, 'numbers').length, '当日不同号码')].join('');
-      document.getElementById('combinationRows').innerHTML = records.map(record => {
-        const items = [...(record.zodiacs || []), ...(record.numbers || [])].join('、') || '-';
-        const method = record.status === 'success_browser' ? '浏览器兜底' : record.status === 'success_http' ? 'HTTP' : '-';
-        const status = record.status === 'failed' ? '<span class="danger-text">失败</span>' : '<span class="success-text">成功</span>';
-        const proof = record.status === 'failed' ? escapeHtml(record.error || '未提供原因') : `<details><summary>查看</summary><div class="muted">${escapeHtml(record.evidence || '')}</div></details>`;
-        return `<tr><td>${escapeHtml(record.sourceLabel)}</td><td>${escapeHtml(record.periodRange || '-')}</td><td>${escapeHtml(items)}</td><td>${method}</td><td>${status}</td><td>${proof}</td></tr>`;
-      }).join('') || '<tr><td colspan="6" class="muted">该日期暂无已验证采集记录</td></tr>';
-      renderBars('combinationZodiacOverlap', overlapItems(records, 'zodiacs').map(row => [row.item, row.moduleCount]).slice(0, 12), '个模块');
-      renderBars('combinationNumberOverlap', overlapItems(records, 'numbers').map(row => [row.item, row.moduleCount]).slice(0, 12), '个模块');
-      if (!overlapItems(records, 'zodiacs').length) document.getElementById('combinationZodiacOverlap').innerHTML = '<span class="muted">暂无跨模块重合生肖</span>';
-      if (!overlapItems(records, 'numbers').length) document.getElementById('combinationNumberOverlap').innerHTML = '<span class="muted">暂无跨模块重合号码</span>';
-    }
-    const wait = milliseconds => new Promise(resolve => setTimeout(resolve, milliseconds));
-    async function manualCrawlCombinations() {
-      const button = document.getElementById('manualCombinationCrawl');
-      button.disabled = true;
-      button.textContent = '采集中';
-      document.getElementById('combinationNotice').textContent = '已开始采集最新组合，页面会自动刷新结果。';
-      try {
-        const response = await fetch(combinationApiBase + '/api/combinations/crawl', { method: 'POST' });
-        if (!response.ok) throw new Error('采集请求未被接受');
-        await wait(5000);
-        await loadCombinationData();
-      } catch (error) {
-        document.getElementById('combinationNotice').textContent = `手动采集未启动：${error instanceof Error ? error.message : '未知错误'}`;
-      } finally {
-        button.disabled = false;
-        button.textContent = '手动采集最新组合';
-      }
     }
 
     function renderRecords() {
@@ -1976,50 +1996,15 @@
       document.getElementById("addModal").setAttribute("aria-hidden", "true");
     }
 
-    const combinationPassword = '0775';
-    let combinationUnlocked = sessionStorage.getItem('tema-combination-unlocked') === '1';
-    function activateTab(tabName) {
-      document.querySelectorAll('.tab').forEach(tab => {
-        tab.classList.toggle('active', tab.dataset.tab === tabName);
-      });
-      ["simulate", "basic", "dashboard", "records", "streak", "monthly", "reference", "combinations"].forEach(name => {
-        document.getElementById(name + "Panel").classList.toggle("hidden", tabName !== name);
-      });
-      if (tabName === 'combinations') loadCombinationData();
-    }
-    function showCombinationPasswordModal() {
-      document.getElementById('combinationPasswordMessage').textContent = '';
-      document.getElementById('combinationPasswordInput').value = '';
-      document.getElementById('combinationPasswordModal').classList.add('open');
-      document.getElementById('combinationPasswordModal').setAttribute('aria-hidden', 'false');
-      document.getElementById('combinationPasswordInput').focus();
-    }
-    function closeCombinationPasswordModal() {
-      document.getElementById('combinationPasswordModal').classList.remove('open');
-      document.getElementById('combinationPasswordModal').setAttribute('aria-hidden', 'true');
-    }
     document.querySelectorAll(".tab").forEach(tab => {
       tab.addEventListener("click", () => {
-        if (tab.dataset.tab === 'combinations' && !combinationUnlocked) {
-          showCombinationPasswordModal();
-          return;
-        }
-        activateTab(tab.dataset.tab);
+        document.querySelectorAll(".tab").forEach(x => x.classList.remove("active"));
+        tab.classList.add("active");
+        ["simulate", "basic", "dashboard", "records", "streak", "monthly", "reference"].forEach(name => {
+          document.getElementById(name + "Panel").classList.toggle("hidden", tab.dataset.tab !== name);
+        });
       });
     });
-
-    document.getElementById('combinationPasswordForm').addEventListener('submit', event => {
-      event.preventDefault();
-      if (document.getElementById('combinationPasswordInput').value !== combinationPassword) {
-        document.getElementById('combinationPasswordMessage').textContent = '密码不正确，请重试。';
-        return;
-      }
-      combinationUnlocked = true;
-      sessionStorage.setItem('tema-combination-unlocked', '1');
-      closeCombinationPasswordModal();
-      activateTab('combinations');
-    });
-    document.getElementById('cancelCombinationPassword').addEventListener('click', closeCombinationPasswordModal);
 
     document.getElementById("versionBtn").addEventListener("click", () => {
       document.getElementById("versionInfo").classList.toggle("open");
@@ -2078,7 +2063,7 @@
     });
 
     document.getElementById("resetBtn").addEventListener("click", () => {
-      if (!confirm("确认恢复初始 220 条数据吗？当前本地修改会被覆盖。")) return;
+      if (!confirm("确认恢复初始 331 条数据吗？当前本地修改会被覆盖。")) return;
       records = parseCsv(seedCsv);
       saveRecords();
       render();
@@ -2097,10 +2082,6 @@
       a.click();
       URL.revokeObjectURL(url);
     });
-
-    document.getElementById('combinationDate').addEventListener('change', loadCombinationData);
-    document.getElementById('combinationRange').addEventListener('change', renderCombinations);
-    document.getElementById('manualCombinationCrawl').addEventListener('click', manualCrawlCombinations);
 
     render();
   </script>
